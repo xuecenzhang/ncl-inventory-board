@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NCL 库存看板</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#172c3d;font:16px system-ui,sans-serif}main{max-width:1024px;margin:auto;padding:clamp(24px,6vw,64px) 24px}header{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;border-bottom:1px solid #c9d8df;padding-bottom:20px}h1{font-size:clamp(28px,5vw,46px);margin:0}h2{font-size:1rem;margin:0;color:#385768}p{line-height:1.65}.status{background:#dfebf0;border-radius:999px;padding:8px 14px;color:#234451}.grid{margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}.card{background:white;border:1px solid #dbe4e9;border-radius:14px;padding:24px}.value{font-size:34px;font-weight:650;margin:10px 0 0}.note{color:#385768}
+</style>
+</head>
+<body><main id="ncl"><header><h1>NCL 库存看板</h1><span class="status">预览 · 示例数据</span></header>
+<section class="grid" aria-label="库存概览">
+<article class="card"><h2>库位数</h2><p class="value">120</p></article>
+<article class="card"><h2>总库存</h2><p class="value">1,250</p></article>
+<article class="card"><h2>可用库存</h2><p class="value">1,200</p></article>
+<article class="card"><h2>已占用库存</h2><p class="value">50</p></article>
+</section><p class="note">数据来源：示例。WMS 同步尚未启用。</p></main></body></html>
